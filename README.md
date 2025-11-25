@@ -1,6 +1,6 @@
 # export-chatgpt-to-obsidian-format
 
-Tools to turn the ChatGPT export ZIP into an Obsidian vault, organized by projects, with full/incremental exports, indices, and bundled Obsidian theme/snippets.
+Tools to turn the ChatGPT export ZIP into an Obsidian vault, organized by projects, with full/incremental exports, indexes, and bundled Obsidian theme/snippets.
 
 > This project is localized (EN/ES/FR). Set `LOCALE=en|es|fr` (or pick it in the CLI) to change UI/output language.
 
