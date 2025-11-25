@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment / local config
+.env
+.env.*
+/.obsidian
+
+# Build / output / archives
+archive/
+config/
+data/
+export/
+*.zip
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

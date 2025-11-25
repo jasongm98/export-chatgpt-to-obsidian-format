@@ -1,0 +1,35 @@
+{
+  "name": "export-chatgpt-to-obsidian-format",
+  "version": "1.0.0",
+  "description": "Convert ChatGPT export ZIPs into a structured Obsidian vault (projects, full/incremental, i18n).",
+  "keywords": [
+    "chatgpt",
+    "export",
+    "i18n",
+    "markdown",
+    "obsidian",
+    "zip"
+  ],
+  "author": "Jason Gass Martinez",
+  "license": "ISC",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "export": "node ./src/export_chats.js",
+    "export:inc": "node ./src/export_chats_incremental.js",
+    "i18n:check": "node ./scripts/check_i18n.js",
+    "i18n:sort": "node ./scripts/check_i18n.js --sort",
+    "inspect": "node ./src/inspect_chat_with_message.js",
+    "lint": "eslint . --ext .js",
+    "lint:fix": "eslint . --ext .js --fix",
+    "projects": "node ./src/projects_setup.js",
+    "start": "node ./index.js",
+    "test": "echo \"No tests configured\""
+  },
+  "devDependencies": {
+    "eslint": "^9.12.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "cssTheme": "Atom",
+  "enabledCssSnippets": [
+    "chatgpt-styles"
+  ]
+}

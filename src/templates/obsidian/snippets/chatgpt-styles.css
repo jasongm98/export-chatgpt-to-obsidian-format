@@ -1,0 +1,16 @@
+/* ChatGPT Obsidian Enhancements */
+.markdown-preview-view h1:contains("Prompt"),
+.markdown-source-view h1:contains("Prompt") { color: var(--text-accent); }
+.markdown-preview-view h1:contains("Respuesta"),
+.markdown-source-view h1:contains("Respuesta") { color: var(--color-green); }
+.markdown-preview-view h1 + p,
+.markdown-preview-view h1 + div { padding: 12px; border-radius: 8px; margin-bottom: 18px; }
+.theme-dark { --prompt-bg: #1f1f1f; --response-bg: #1f2620; }
+.theme-dark h1:contains("Prompt") + p { background: var(--prompt-bg); border-left: 4px solid #519aba; }
+.theme-dark h1:contains("Respuesta") + p { background: var(--response-bg); border-left: 4px solid #4caf50; }
+.theme-light { --prompt-bg: #f3f7ff; --response-bg: #f4fff4; }
+.theme-light h1:contains("Prompt") + p { background: var(--prompt-bg); border-left: 4px solid #0066cc; }
+.theme-light h1:contains("Respuesta") + p { background: var(--response-bg); border-left: 4px solid #0a8811; }
+.markdown-preview-view pre code { border-radius: 6px; padding: 10px; font-size: 0.95em; }
+.markdown-preview-view table { border-radius: 6px; overflow: hidden; }
+.markdown-preview-view table th { background: var(--background-secondary); font-weight: bold; }
